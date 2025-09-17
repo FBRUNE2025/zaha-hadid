@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Zaha Hadid</title>
+  <style>
+    :root {
+      --background: #0a0a0a;
+      --foreground: #f5f5f5;
+      --muted: #b0b0b0;
+      --accent: #d4af37; /* Dorado */
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: var(--background);
+      color: var(--foreground);
+    }
+    header {
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+    }
+    nav a {
+      margin-left: 1.5rem;
+      color: var(--foreground);
+      text-decoration: none;
+      position: relative;
+      font-weight: bold;
+    }
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      width: 0%;
+      height: 2px;
+      background-color: var(--accent);
+      transition: width 0.3s ease;
+    }
+    nav a:hover::after {
+      width: 100%;
+    }
+    section {
+      padding: 4rem 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    h1, h2 {
+      color: var(--accent);
+    }
+    .buttons a {
+      display: inline-block;
+      margin-right: 1rem;
+      margin-top: 1rem;
+      padding: 0.5rem 1rem;
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      border-radius: 8px;
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .buttons a:hover {
+      background: var(--accent);
+      color: var(--background);
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      border-top: 1px solid rgba(212, 175, 55, 0.3);
+      margin-top: 2rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Zaha Hadid</div>
+    <nav>
+      <a href="#bio">Biografía</a>
+      <a href="#projects">Proyectos</a>
+      <a href="#timeline">Línea de tiempo</a>
+    </nav>
+  </header>
+
+  <section id="bio">
+    <h1>Zaha Hadid</h1>
+    <p>
+      Zaha Hadid (1950-2016) fue una arquitecta iraquí-británica reconocida mundialmente por sus diseños futuristas
+      y formas fluidas que transformaron la arquitectura contemporánea.
+    </p>
+    <div class="buttons">
+      <a href="#projects">Ver proyectos</a>
+      <a href="#timeline">Ir a línea de tiempo</a>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Proyectos destacados</h2>
+    <ul>
+      <li>Centro Acuático de Londres</li>
+      <li>Museo MAXXI en Roma</li>
+      <li>Ópera de Guangzhou</li>
+      <li>Torre Generali en Milán</li>
+    </ul>
+  </section>
+
+  <section id="timeline">
+    <h2>Línea de tiempo</h2>
+    <ul>
+      <li>1950 - Nace en Bagdad, Irak</li>
+      <li>1972 - Estudia en la Architectural Association de Londres</li>
+      <li>2004 - Primera mujer en recibir el Premio Pritzker</li>
+      <li>2016 - Fallece en Miami, EE.UU.</li>
+    </ul>
+  </section>
+
+  <footer>
+    Hecho por Flavia Carolina Brunetto - TP1 UNIVERSOS VISUALES - Zaha Hadid
+  </footer>
+</body>
+</html>
